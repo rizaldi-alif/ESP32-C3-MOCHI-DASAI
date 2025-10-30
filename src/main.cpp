@@ -47,7 +47,7 @@ void loop()
     lookLeft.draw();
     if (lookLeft.isFinished())
     {
-      lookLeft.reset(); // Reset animasi Intro sebelum memulai
+      // lookLeft.reset(); // Reset animasi Intro sebelum memulai
       currentState = PLAYING_LOOK_LEFT;
     }
     break;
